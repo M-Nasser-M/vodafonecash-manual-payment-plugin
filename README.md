@@ -45,7 +45,7 @@ This plugin provides a **manual payment provider** for Vodafone Cash, a popular 
 
 ## Compatibility
 
-This plugin is compatible with Medusa v2.18.0 and above, and requires Node.js 20 or higher.
+This plugin is compatible with Medusa v2.24.3 and above, and requires Node.js 22.22.0 or higher.
 
 ## Installation
 
